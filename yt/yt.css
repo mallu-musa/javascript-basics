@@ -1,11 +1,12 @@
 .ytlogo{
-    width: 90px;
-    height: 30px;
+    width: 25px;
+    height: 18px;
     /* background: none;
     border: 45px;
     border-radius: 100%; */
     justify-content: space-around;
     margin-left: 15px;
+    margin-top: 20px;
 }
 /* .searchbar{
     text-align: center;
@@ -17,26 +18,43 @@
     height: 30px;
     border-bottom-left-radius: 20px;
     margin-left: 40px;
+    align-items: center;
+    justify-content: center;
+    border: 1px;
+    border-style: solid;
+    /* text-align: center; */
 }
 #searchbutton{
     border-top-right-radius: 20px;
     border-bottom-right-radius: 20px;
+    width: 35px;
+    height: 30px;
+    border: 1px;
+    border-style: solid;
+    border-left: 0px;
 }
 .hehe{
     display: flex;
 }
-.menuimg{
-    width: 65px;
-    height: 25px;
-    gap: 20px;
+.menubutttonss{
+    border: 0px;
+    background-color: rgb(255, 255, 255);
+    width: 30px;
+    height: 30px;
 }
+.menuimg{
+    font-size: 25px;
+    gap: 20px;
+    border: 0px;
+}
+
 .menuu{
     display: flex;
     flex-wrap: wrap;
     gap: 12px;
     margin-top: 12px;
     flex-direction: column;
-    width: fit-content;
+    width:200px;
 }
 .homebut{
     width:50px;
@@ -55,4 +73,83 @@ a{
 }
 .menu{
     border-radius: 12px;
+}
+.searchdiv{
+    align-items: center;
+    display: flex;
+}
+.shorts{
+    width: 25px;
+    height: 25px;
+}
+/* .logodiv{
+    display: inline;
+} */
+.head{
+    margin-top: 17px;
+    font-weight: 700;
+}
+.newsup{
+    font-weight: 400;
+    font-size: 8px;
+    margin: 15px;
+    margin-left: 0px;
+    text-align: start;
+    margin-right: 300px;
+}
+.outputvoice{
+    border: 0px;
+    background-color: rgb(255, 255, 255);
+    border-color:rgb(255, 255, 255) ;
+    border-radius: 24px;
+    width: fit-content;
+    height: fit-content;
+    margin-top: 7px;
+    font-size: 8px;
+}
+.round{
+    border-radius: 100%;
+    align-items: center;
+    width: fit-content;
+    height: fit-content;
+    margin-top: 7px;
+    border: 0px;
+    margin-left: 10px;
+}
+.threedots{
+    margin-top: 15px;
+    margin-left: 200px;
+
+}
+.signinb{
+    border-radius: 24px;
+    height: 30px;
+    width: 80px;
+    text-align: center;
+    font-size: 12px;
+    margin-left: 20px;
+    margin-top: 8px;
+    background-color: rgb(255, 255, 255);
+    color: rgb(6, 95, 202);
+    border: 1px;
+    border-color: rgba(71, 62, 62, 0.771);
+    border-style: solid;
+}
+#back{
+    width: fit-content;
+    height: fit-content;
+    font-size: 10px;
+    border-radius: 30px;
+    border: 0px;
+    display: none;
+}
+#videos{
+    display: grid;
+    gap: 20px;
+    grid-template-columns: repeat(3,1fr);
+    margin-top: 50px;
+    border-radius: 30px;
+}
+.arooo{
+    display: flex;
 }

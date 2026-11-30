@@ -5,23 +5,60 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <link rel="stylesheet" href="yt.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
 </head>
 <body>
     <div class="hehe">
-        <button><svg xmlns="http://www.w3.org/2000/svg" height="24" width="24"><path d="M20 5H4a1 1 0 000 2h16a1 1 0 100-2Zm0 6H4a1 1 0 000 2h16a1 1 0 000-2Zm0 6H4a1 1 0 000 2h16a1 1 0 000-2Z" class="menu"></path></svg>
-        </button>
-  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7rm59UBH0u_q7SRTt3MyWxeLWRbiqGNBZbNQHawgMyg&s=10" alt="yt logo" class="ytlogo">
+        <button class="homebut" id="homebut4" onmousemove="colorchange4()" onmouseleave="color4()" onclick="openmenu()">
+            <span class="menuimg">☰</span>
+        </button > 
+        <button id="back" onclick="backmenu()"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="12px" height="12px">
+          <path fill-rule="evenodd" d="M1 8a7 7 0 1 0 14 0A7 7 0 0 0 1 8m15 0A8 8 0 1 1 0 8a8 8 0 0 1 16 0m-4.5-.5a.5.5 0 0 1 0 1H5.707l2.147 2.146a.5.5 0 0 1-.708.708l-3-3a.5.5 0 0 1 0-.708l3-3a.5.5 0 1 1 .708.708L5.707 7.5z"/>
+        </svg> back</button>
+  <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/YouTube_full-color_icon_%282017%29.svg/3840px-YouTube_full-color_icon_%282017%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" alt="yt logo" class="ytlogo"> <span class="head">YouTube</span><span class="newsup">IN</span>
+  <div class="searchdiv">
 <input type="text" placeholder="search" id="search"><button id="searchbutton" onclick="searchmn()">
-    <svg xmlns="http://www.w3.org/2000/svg" height="24" viewBox="0 0 24 24" width="24" focusable="false" aria-hidden="true" style="pointer-events: none; display: inherit; width: 100%; height: 100%;"><path d="M11 2a9 9 0 105.641 16.01.966.966 0 00.152.197l3.5 3.5a1 1 0 101.414-1.414l-3.5-3.5a1 1 0 00-.197-.153A8.96 8.96 0 0020 11a9 9 0 00-9-9Zm0 2a7 7 0 110 14 7 7 0 010-14Z"></path></svg></button>
-    </div>
+    <svg xmlns="http://www.w3.org/2000/svg"><path d="M11 2a9 9 0 105.641 16.01.966.966 0 00.152.197l3.5 3.5a1 1 0 101.414-1.414l-3.5-3.5a1 1 0 00-.197-.153A8.96 8.96 0 0020 11a9 9 0 00-9-9Zm0 2a7 7 0 110 14 7 7 0 010-14Z"></path></svg></button>
+</div>
+ <button onmouseover="colorchange5()" onmouseleave="color5()" onclick="voice()" class="round"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-mic" viewBox="0 0 16 16">
+    <path d="M3.5 6.5A.5.5 0 0 1 4 7v1a4 4 0 0 0 8 0V7a.5.5 0 0 1 1 0v1a5 5 0 0 1-4.5 4.975V15h3a.5.5 0 0 1 0 1h-7a.5.5 0 0 1 0-1h3v-2.025A5 5 0 0 1 3 8V7a.5.5 0 0 1 .5-.5"/>
+    <path d="M10 8a2 2 0 1 1-4 0V3a2 2 0 1 1 4 0zM8 0a3 3 0 0 0-3 3v5a3 3 0 0 0 6 0V3a3 3 0 0 0-3-3"/>
+  </svg></button> <input type="text" readonly class="outputvoice" id="outputvoice">
+  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16" class="threedots">
+    <path d="M9.5 13a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0m0-5a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0m0-5a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0"/>
+  </svg>
+  <button class="signinb" id="signinb" onmouseover="colorchange6()" onmouseleave="color6()"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-person-circle" viewBox="0 0 16 16">
+    <path d="M11 6a3 3 0 1 1-6 0 3 3 0 0 1 6 0"/>
+    <path fill-rule="evenodd" d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8m8-7a7 7 0 0 0-5.468 11.37C3.242 11.226 4.805 10 8 10s4.757 1.225 5.468 2.37A7 7 0 0 0 8 1"/>
+  </svg> sign in</button>
+    </div> <div class="arooo">
     <div class="menuu">
         <!-- <nav> -->
-    <button id="homebut" class="homebut" onmousemove="colorchange()" onmouseleave="color()"><a href="https://www.youtube.com/">home</a></button>
-    <button id="homebut1" class="homebut" onmousemove="colorchange1()" onmouseleave="color1()"><a href="https://www.youtube.com/shorts/">shorts</a></button>
-    <button id="homebut2" class="homebut" onmousemove="colorchange2()" onmouseleave="color2()"><a href="https://www.youtube.com/feed/subscriptions">subscription</a></button>
-    <button id="homebut3" class="homebut" onmousemove="colorchange3()" onmouseleave="color3()"><a href="https://www.youtube.com/feed/you">you</a></button>
+    <button id="homebut" class="homebut" onmousemove="colorchange()" onmouseleave="color()"><a href="https://www.youtube.com/"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-house-door-fill" viewBox="0 0 16 16">
+        <path d="M6.5 14.5v-3.505c0-.245.25-.495.5-.495h2c.25 0 .5.25.5.5v3.5a.5.5 0 0 0 .5.5h4a.5.5 0 0 0 .5-.5v-7a.5.5 0 0 0-.146-.354L13 5.793V2.5a.5.5 0 0 0-.5-.5h-1a.5.5 0 0 0-.5.5v1.293L8.354 1.146a.5.5 0 0 0-.708 0l-6 6A.5.5 0 0 0 1.5 7.5v7a.5.5 0 0 0 .5.5h4a.5.5 0 0 0 .5-.5"/>
+      </svg><span id="home">Home</span></a></button>
+    <button id="homebut1" class="homebut" onmousemove="colorchange1()" onmouseleave="color1()"><a href="https://www.youtube.com/shorts/"> <img src="https://img.icons8.com/m_outlined/1200/youtube-shorts.jpg" alt="shorts" class="shorts"><span id="short">Shorts</span></a></button>
+    <button id="homebut2" class="homebut" onmousemove="colorchange2()" onmouseleave="color2()"><a href="https://www.youtube.com/feed/subscriptions"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-play-btn" viewBox="0 0 16 16">
+        <path d="M6.79 5.093A.5.5 0 0 0 6 5.5v5a.5.5 0 0 0 .79.407l3.5-2.5a.5.5 0 0 0 0-.814z"/>
+        <path d="M0 4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2zm15 0a1 1 0 0 0-1-1H2a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1z"/>
+      </svg><span id="sub">Subscription</span></a></button>
+    <button id="homebut3" class="homebut" onmousemove="colorchange3()" onmouseleave="color3()"><a href="https://www.youtube.com/feed/you"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-person-circle" viewBox="0 0 16 16">
+        <path d="M11 6a3 3 0 1 1-6 0 3 3 0 0 1 6 0"/>
+        <path fill-rule="evenodd" d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8m8-7a7 7 0 0 0-5.468 11.37C3.242 11.226 4.805 10 8 10s4.757 1.225 5.468 2.37A7 7 0 0 0 8 1"/>
+      </svg><br id="br"> <span id="you">You</span></a></button>
+      <div id="hiddenmenu">
+      </div>
 <!-- </nav> -->
 </div>
+<div id="videos">
+  <iframe src="https://www.youtube.com/embed/qBgPqkEzzMI" frameborder="0" width="450px" height="250px"></iframe>
+  <iframe src="https://www.youtube.com/embed/PXo_HLRVaVI" frameborder="0" width="450px" height="250px"></iframe>
+  <iframe src="https://www.youtube.com/embed/m9ftPmv9Eb8" frameborder="0" width="450px" height="250px"></iframe>
+  <iframe src="https://www.youtube.com/embed/NHPBHRkkMMo" frameborder="0" width="500px" height="250px"></iframe>
+  <iframe src="https://www.youtube.com/embed/ws3qlxp1A40" frameborder="0" width="500px" height="250px"></iframe>
+  <iframe src="https://www.youtube.com/embed/ZfW6-4_TUCQ" frameborder="0" width="500px" height="250px"></iframe>
+
+</div></div>
 <script src="ytscript.js"></script>
 </body>
 </html>

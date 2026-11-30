@@ -34,3 +34,87 @@ function color3(){
     mn=document.getElementById("homebut3");
     mn.style.backgroundColor="";
 }
+function color4(){
+    mn=document.getElementById("homebut4");
+    mn.style.backgroundColor="";
+}
+function colorchange4(){
+    mn=document.getElementById("homebut4");
+    mn.style.backgroundColor="rgb(216, 219, 221)";
+}
+function colorchange5(){
+    mn=document.getElementById("outputvoice");
+    mn.style.backgroundColor="rgb(216, 219, 221)";
+    out=document.getElementById("outputvoice");
+    he="search with your voice";
+    out.value=he;
+    out.style.color="";
+}
+function color5(){
+    mn=document.getElementById("outputvoice");
+    mn.style.backgroundColor="";
+    out=document.getElementById("outputvoice");
+    he="";
+    mn.value=he;
+}
+function colorchange6(){
+    mn=document.getElementById("signinb");
+    mn.style.backgroundColor="rgba(222, 241, 255)";
+}
+function color6(){
+    mn=document.getElementById("signinb");
+    mn.style.backgroundColor="";
+}
+function openmenu(){
+    mn=document.getElementById("homebut");
+    mn.style.width="fit-content";
+    mn=document.getElementById("home");
+    mn.style.marginLeft="10px";
+    mn.style.fontSize="13px";
+    mn=document.getElementById("homebut1");
+    mn.style.width="fit-content";
+    mn=document.getElementById("short");
+    mn.style.marginLeft="10px";
+    mn.style.fontSize="13px";
+    mn=document.getElementById("homebut2");
+    mn.style.width="fit-content";
+    mn=document.getElementById("sub");
+    mn.style.marginLeft="10px";
+    mn.style.fontSize="10px";
+    mn=document.getElementById("homebut3");
+    mn.style.width="fit-content";
+    mn=document.getElementById("you");
+    mn.style.marginLeft="10px";
+    mn.style.fontSize="13px";
+    mn=document.getElementById("br");
+    mn.style.display="none";
+    mn=document.getElementById("back");
+    mn.style.display="flex";
+
+}
+ function backmenu(){
+    mn=document.getElementById("homebut");
+    mn.style.width="";
+    mn=document.getElementById("home");
+    mn.style.marginLeft="";
+    mn.style.fontSize="";
+    mn=document.getElementById("homebut1");
+    mn.style.width="";
+    mn=document.getElementById("short");
+    mn.style.marginLeft="";
+    mn.style.fontSize="";
+    mn=document.getElementById("homebut2");
+    mn.style.width="";
+    mn=document.getElementById("sub");
+    mn.style.marginLeft="";
+    mn.style.fontSize="";
+    mn=document.getElementById("homebut3");
+    mn.style.width="";
+    mn=document.getElementById("you");
+    mn.style.marginLeft="";
+    mn.style.fontSize="";
+    mn=document.getElementById("br");
+    mn.style.display="";
+    mn=document.getElementById("back");
+    mn.style.display="";
+ }
