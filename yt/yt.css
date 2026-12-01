@@ -54,13 +54,13 @@
     gap: 12px;
     margin-top: 12px;
     flex-direction: column;
-    width:200px;
+    width:fit-content;
 }
 .homebut{
     width:50px;
     overflow-wrap: break-word;
     font-size: 9px;
-    text-align: center;
+    text-align: left;
     height: 45px;
     background-color: rgb(255, 255, 255);
     border: 0px;
@@ -79,8 +79,8 @@ a{
     display: flex;
 }
 .shorts{
-    width: 25px;
-    height: 25px;
+    width: 20px;
+    height: 20px;
 }
 /* .logodiv{
     display: inline;
@@ -153,3 +153,65 @@ a{
 .arooo{
     display: flex;
 }
+.i1m{
+    width: fit-content;
+    overflow-wrap: break-word;
+    align-items: center;
+    border-radius: 25px;
+    text-align: center;
+}
+.i1{
+    margin-top: 10px;
+}
+.i2m{
+    width: fit-content;
+    overflow-wrap: break-word;
+    align-items: center;
+    border-radius: 25px;
+    text-align: center;
+}
+.i2{
+    margin-top: 10px;
+}
+.i3m{
+    width: fit-content;
+    overflow-wrap: break-word;
+    align-items: center;
+    border-radius: 25px;
+    text-align: center;
+}
+.i3{
+    margin-top: 10px;
+}
+.i4m{
+    width: fit-content;
+    overflow-wrap: break-word;
+    align-items: center;
+    border-radius: 25px;
+    text-align: center;
+}
+.i4{
+    margin-top: 10px;
+}
+.i5m{
+    width: fit-content;
+    overflow-wrap: break-word;
+    align-items: center;
+    border-radius: 25px;
+    text-align: center;
+}
+.i5{
+    margin-top: 10px;
+}
+.i6m{
+    width: fit-content;
+    overflow-wrap: break-word;
+    align-items: center;
+    border-radius: 25px;
+    text-align: center;
+}
+.i6{
+    margin-top: 10px;
+    text-align: center;
+}
+

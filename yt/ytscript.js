@@ -67,29 +67,38 @@ function color6(){
 }
 function openmenu(){
     mn=document.getElementById("homebut");
-    mn.style.width="fit-content";
+    mn.style.width="150px";
+    mn.style.overflowWrap="";
     mn=document.getElementById("home");
-    mn.style.marginLeft="10px";
+    // mn.style.marginLeft="10px";
     mn.style.fontSize="13px";
     mn=document.getElementById("homebut1");
-    mn.style.width="fit-content";
+    mn.style.width="150px";
+    mn.style.overflowWrap="";
     mn=document.getElementById("short");
-    mn.style.marginLeft="10px";
+    mn.style.overflowWrap="";
+    // mn.style.marginLeft="10px";
     mn.style.fontSize="13px";
     mn=document.getElementById("homebut2");
-    mn.style.width="fit-content";
+    mn.style.width="150px";
+    mn.style.overflowWrap="";
     mn=document.getElementById("sub");
-    mn.style.marginLeft="10px";
+    // mn.style.marginLeft="10px";
     mn.style.fontSize="10px";
+    // mn.style.marginLeft="10px";
     mn=document.getElementById("homebut3");
-    mn.style.width="fit-content";
+    mn.style.width="150px";
+    mn.style.overflowWrap="";
     mn=document.getElementById("you");
-    mn.style.marginLeft="10px";
+    // mn.style.marginLeft="10px";
     mn.style.fontSize="13px";
     mn=document.getElementById("br");
     mn.style.display="none";
     mn=document.getElementById("back");
     mn.style.display="flex";
+    mn.document.getElementById("videos");
+    mn.style.marginLeft="10px";
+    
 
 }
  function backmenu(){
@@ -118,3 +127,51 @@ function openmenu(){
     mn=document.getElementById("back");
     mn.style.display="";
  }
+ function yescolor1(){
+    mn=document.getElementById("i1");
+    mn.style.backgroundColor="antiquewhite";
+}
+function nocolor1(){
+    mn=document.getElementById("i1");
+    mn.style.backgroundColor="";
+}
+function yescolor2(){
+    mn=document.getElementById("i2");
+    mn.style.backgroundColor="antiquewhite";
+}
+function nocolor2(){
+    mn=document.getElementById("i2");
+    mn.style.backgroundColor="";
+}
+function yescolor3(){
+    mn=document.getElementById("i3");
+    mn.style.backgroundColor="antiquewhite";
+}
+function nocolor3(){
+    mn=document.getElementById("i3");
+    mn.style.backgroundColor="";
+}
+function yescolor4(){
+    mn=document.getElementById("i4");
+    mn.style.backgroundColor="antiquewhite";
+}
+function nocolor4(){
+    mn=document.getElementById("i4");
+    mn.style.backgroundColor="";
+}
+function yescolor5(){
+    mn=document.getElementById("i5");
+    mn.style.backgroundColor="antiquewhite";
+}
+function nocolor5(){
+    mn=document.getElementById("i5");
+    mn.style.backgroundColor="";
+}
+function yescolor6(){
+    mn=document.getElementById("i6");
+    mn.style.backgroundColor="antiquewhite";
+}
+function nocolor6(){
+    mn=document.getElementById("i6");
+    mn.style.backgroundColor="";
+}
