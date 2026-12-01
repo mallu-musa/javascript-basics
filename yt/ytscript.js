@@ -96,8 +96,8 @@ function openmenu(){
     mn.style.display="none";
     mn=document.getElementById("back");
     mn.style.display="flex";
-    mn.document.getElementById("videos");
-    mn.style.marginLeft="10px";
+    mn=document.getElementsByClassName("homebut");
+    mn.style.textAlign="left";
     
 
 }
