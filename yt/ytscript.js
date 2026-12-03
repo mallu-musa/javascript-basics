@@ -96,7 +96,7 @@ function openmenu(){
     mn.style.display="none";
     mn=document.getElementById("back");
     mn.style.display="flex";
-    mn=document.getElementsByClassName("homebut");
+    mn=document.getElementsByClassName("mntgxo");
     mn.style.textAlign="left";
     
 
