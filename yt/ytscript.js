@@ -68,27 +68,30 @@ function color6(){
 function openmenu(){
     mn=document.getElementById("homebut");
     mn.style.width="150px";
-    mn.style.overflowWrap="";
+    mn.style.textAlign="left";
     mn=document.getElementById("home");
     // mn.style.marginLeft="10px";
     mn.style.fontSize="13px";
     mn=document.getElementById("homebut1");
     mn.style.width="150px";
-    mn.style.overflowWrap="";
+    // mn.style.overflowWrap="";
+    mn.style.textAlign="left";
     mn=document.getElementById("short");
-    mn.style.overflowWrap="";
+    // mn.style.overflowWrap="";
     // mn.style.marginLeft="10px";
     mn.style.fontSize="13px";
     mn=document.getElementById("homebut2");
     mn.style.width="150px";
-    mn.style.overflowWrap="";
+    // mn.style.overflowWrap="";
+    mn.style.textAlign="left";
     mn=document.getElementById("sub");
     // mn.style.marginLeft="10px";
     mn.style.fontSize="10px";
     // mn.style.marginLeft="10px";
     mn=document.getElementById("homebut3");
     mn.style.width="150px";
-    mn.style.overflowWrap="";
+    // mn.style.overflowWrap="";
+    mn.style.textAlign="left";
     mn=document.getElementById("you");
     // mn.style.marginLeft="10px";
     mn.style.fontSize="13px";
@@ -96,29 +99,31 @@ function openmenu(){
     mn.style.display="none";
     mn=document.getElementById("back");
     mn.style.display="flex";
-    mn=document.getElementsByClassName("mntgxo");
-    mn.style.textAlign="left";
     
 
 }
  function backmenu(){
     mn=document.getElementById("homebut");
     mn.style.width="";
+    mn.style.textAlign="";
     mn=document.getElementById("home");
     mn.style.marginLeft="";
     mn.style.fontSize="";
     mn=document.getElementById("homebut1");
     mn.style.width="";
+    mn.style.textAlign="";
     mn=document.getElementById("short");
     mn.style.marginLeft="";
     mn.style.fontSize="";
     mn=document.getElementById("homebut2");
     mn.style.width="";
+    mn.style.textAlign="";
     mn=document.getElementById("sub");
     mn.style.marginLeft="";
     mn.style.fontSize="";
     mn=document.getElementById("homebut3");
     mn.style.width="";
+    mn.style.textAlign="";
     mn=document.getElementById("you");
     mn.style.marginLeft="";
     mn.style.fontSize="";
@@ -175,3 +180,11 @@ function nocolor6(){
     mn=document.getElementById("i6");
     mn.style.backgroundColor="";
 }
+
+// function scrolll()
+// {
+//     mnscroll= null;
+//     mntg=60;
+//     mnspeed=10;
+
+// }
