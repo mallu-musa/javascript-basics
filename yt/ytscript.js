@@ -181,10 +181,33 @@ function nocolor6(){
     mn.style.backgroundColor="";
 }
 
-// function scrolll()
-// {
-//     mnscroll= null;
-//     mntg=60;
-//     mnspeed=10;
+function moveLeft() {
+    document.getElementById("sugg").scrollBy({
+        left: -400,
+        behavior: "smooth"
+    });
+}
 
-// }
+function moveRight() {
+    document.getElementById("sugg").scrollBy({
+        left: 400,
+        behavior: "smooth"
+    });
+}
+// onmouseover="clr1()" onmouseleave="nclr1()"
+function clr1(){
+    srb1=document.getElementById("srb1");
+    srb1.style.backgroundColor="grey";
+}
+function nclr1(){
+    srb1=document.getElementById("srb1");
+    srb1.style.backgroundColor="";
+}
+function clr2(){
+    srb1=document.getElementById("srb2");
+    srb1.style.backgroundColor="grey";
+}
+function nclr2(){
+    srb1=document.getElementById("srb2");
+    srb1.style.backgroundColor="";
+}
