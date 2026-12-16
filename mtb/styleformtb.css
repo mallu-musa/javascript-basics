@@ -2,3 +2,9 @@ body{
     background-color: #ffe4c4;
     text-align: center;
 }
+#lal{
+    display: none;
+    text-align: center;
+    margin-left: 700px;
+    font-size: 50px;
+}

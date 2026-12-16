@@ -70,10 +70,10 @@ function ehhh(){
         document.write("you can vote");
     }
     else if(age==0){
-        document.write("odra");
+        document.write("wrong age");
     }
     else if(age>=130){
-        document.write("pinne world record thanne 122 ollu");
+        document.write(" wrong age");
     }
     else{
         document.write("oh sorry bro , your a minor");
@@ -91,8 +91,10 @@ function ehhh(){
 //     kunjava.style.top=kunjan +"px";
 //     kunjava.style.transition="0.2s ease-out";
 //     kunjava.value="try one more time";
+//     mn=getElementById("lal");
+//     mn.style.display="";
 //  }
 //  function ykyk(){
-//     mn=document.getElementById("ykykb");
+//     mn=document.getElementById("rrrr");
 //     mn.value="<a href=https://www.google.com/search?q=musammiln> you did it bro</a>"
 //  }
