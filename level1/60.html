@@ -1,0 +1,21 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        arr=[2,4,3,7,5,8,1,9];
+        target=10;
+        for(i=0;i<arr.length;i++){
+            for(y=i;y<arr.length;y++)
+            {
+                if(arr[i]+arr[y]==target){
+                    document.write(arr[i]+","+arr[y]+"<br>")
+                }
+            }
+        }
+    </script>
+</body>
+</html>
