@@ -1,0 +1,39 @@
+body{
+    text-align: center;
+    align-items: center;
+    gap: 20px;
+    border-radius: 14px;
+}
+#vmc{
+    display: none;
+}
+#outputm{
+    border: 0px;
+    width: 500px;
+    text-align: center;
+    margin-top: 20px;
+}
+#vfc{
+    display: none;
+    gap: 30px;
+    border-radius: 20px;
+}
+#outputf{
+    border: 0px;
+    width: 500px;
+    text-align: center;
+    margin-top: 20px;
+}
+.mlb{
+    border-radius: 24px;
+    border: 1px;
+    border-color: rgb(190, 171, 147);
+    border-style: solid;
+}
+.mlbm{
+    border-radius: 24px;
+    border: 0px;
+    background-color:rgb(255, 255, 255);
+    font-size: 25px;
+    font-style: italic;
+}
