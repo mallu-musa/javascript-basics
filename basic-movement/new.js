@@ -1,5 +1,5 @@
 mn=document.getElementById("hehe");
-move=10;
+move=50;
 x=0;
 y=0;
 document.addEventListener("keydown",function(event){
@@ -15,6 +15,6 @@ document.addEventListener("keydown",function(event){
     if(event.key=="ArrowRight"){
         x+=move;
     }
-mn.style.transform=`(${x}px,${y}px)`
+mn.style.transform=`translate(${x}px,${y}px)`
 }
 );
