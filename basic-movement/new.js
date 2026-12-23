@@ -2,6 +2,7 @@ mn=document.getElementById("hehe");
 move=50;
 x=0;
 y=0;
+mntg=document.getElementById("mntgxo");
 document.addEventListener("keydown",function(event){
     if(event.key=="ArrowUp"){
         y-=move;
@@ -15,6 +16,11 @@ document.addEventListener("keydown",function(event){
     if(event.key=="ArrowRight"){
         x+=move;
     }
+    maxX=mntg.clientWidth-mn.offsetWidth;
+    maxY=mntg.clientHeight-mn.offsetHeight;
+    x=Math.max(0,Math).min(x,maxX);
+    y=Math.max(0,Math).min(y,maxY);
+
 mn.style.transform=`translate(${x}px,${y}px)`
 }
 );
