@@ -1,0 +1,20 @@
+mn=document.getElementById("hehe");
+move=50;
+x=0;
+y=0;
+document.addEventListener("keydown",function(event){
+    if(event.key=="ArrowUp"){
+        y-=move;
+    }
+    if(event.key=="ArrowDown"){
+        y+=move;
+    }
+    if(event.key=="ArrowLeft"){
+        x-=move;
+    }
+    if(event.key=="ArrowRight"){
+        x+=move;
+    }
+mn.style.transform=`translate(${x}px,${y}px)`
+}
+);
